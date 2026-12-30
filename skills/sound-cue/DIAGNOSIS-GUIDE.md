@@ -1,20 +1,22 @@
-# Hook Lab: diagnosis and repair
+# Sound Cue: diagnosis and editor handoff
 
-| Failure | Concrete repair | Quality check |
+| Issue | Evidence required | Practical repair |
 |---|---|---|
-| Generic opening | Name a recognisable situation or decision | Would the intended viewer recognise why this matters? |
-| Product context delayed | Bring category/action into the frame or line | Can a new viewer identify the relevant subject? |
-| Weird but unrelated | Replace spectacle or make the product bridge visible | Does the next beat explain the connection without a paragraph? |
-| Three channels conflict | Align visual, speech and text around one premise | Is the viewer being asked to infer incompatible products/claims? |
-| Claim exceeds evidence | Narrow to demonstrated/supplied facts | Could this wording publish without inventing proof? |
-| Hook promises more than the body gives | Change the promise or supply the actual payoff | Does the first payoff answer the opening? |
-| Wrong audience attracted | Use the audience's specific tension/constraint | Is this attention relevant to the actual offer? |
-| Five near-identical ideas | Change the premise, demonstration or objection | Are these different concepts or synonyms? |
-| Scene impractical | Use available product/props/footage | Can the creator make it within the stated resources? |
-| Voice sounds generic/AI-written | Use concrete observation and direct language | Could this exact sentence belong to almost any brand? |
+| Speech masked | Actual listening or suitable analysis of the supplied cut | Reduce/remove competing cue at that phrase; recheck intelligibility |
+| Cue feels unrelated | Picture/script and source rationale | Replace with product/action sound or silence |
+| Cue lands early/late | Timed video/audio inspection | Align to the visible contact/action; keep stylistic offsets intentional |
+| Every movement has a sound | Cue sheet or inspected cut | Remove events with no clear information/attention job |
+| Product sounds misleading | Product facts plus actual/illustrative source | Use authentic sound or an obviously editorial cue; don't imply an unsupported feature |
+| Sound cuts off | Inspected audio/transition | Allow a suitable tail or clean edit without inventing a measured duration |
+| Perspective changes arbitrarily | Actual cut or a detailed plan | Match distance/room/material to the shot or flag stylisation |
+| Essential meaning disappears on mute | Script/visual review | Add the relevant visible action/text/caption |
+| Source rights unknown | Exact asset licence/use terms | Mark not cleared; provide an original-recording route |
+| “Sounds good” without inspection | No audio was accessible | Reclassify as a plan and give a listening checklist |
 
-## Repeat use
-When previous concepts/results are supplied, keep a compact concept ledger: premise; audience moment; benefit; visual device; claim/evidence; status/result. Do not present a previously rejected premise as new unless a meaningful condition changed. Ask for the ledger only when needed; don't demand one on a first request. New chats do not automatically remember earlier tests.
+## Handoff template
+Cue ID | event anchor | visible action | source/action/material | perspective/environment | actual or illustrative | foreground/under-speech/optional | ending | proposed filename/source | rights status | mute treatment.
 
-## Format adaptation
-A spoken video opening needs a first visual and payoff. A static ad needs image/headline coherence. A text post needs an opening that leads into the actual argument. A carousel cover needs a clear promise that subsequent cards fulfil. Do not force filming notes into a text request or call a carousel cover a video hook.
+Use supplied frame/time anchors only. Leave unknown asset metadata blank with a reason. Separate source/recording directions from any instruction that would actually generate or download audio. No generation, music, sampling or library access is implied by writing a plan.
+
+## When Sound Cue is a poor fit
+A concept with no useful audible product moment, no accessible visual action and no benefit from editorial sound may be better voice-led or silent. The skill should be able to recommend that. A recording or mixing tool can execute a brief; this skill does not pretend to be an audio renderer or mastering engine.

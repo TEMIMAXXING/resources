@@ -1,38 +1,42 @@
-# Hook Lab: optional information template
+# Sound Cue: optional information template
 
-Start with the minimum. The remaining sections help when you want a more specific concept; they are not compulsory.
+For an initial idea, product/action and the intended video are enough. Technical fields are relevant later; don't guess them.
 
 ## Minimum useful start
-What are we promoting or teaching?
-Who should care?
-Where will it appear, and what should the viewer do/learn?
+Product/service and ad idea:
+What actions or scenes will be visible?
+What can you record or already have?
+Wanted output: quick cues / editor brief / review of a supplied cut:
 
 ## Field dictionary
 
 | Field | Why it matters | When needed |
 |---|---|---|
-| Paid ad, educational post, organic video or another format | Sets promise/CTA and branding emphasis | Always clarify if ambiguous |
-| Product/category or central teaching point | Grounds the opening | Every concept |
-| Intended viewer and specific buying/use moment | Makes the tension recognisable | Audience-specific writing |
-| Confirmed benefit/features/offer | Prevents invented claims | Product copy |
-| Actual proof or demonstration available | Determines what can be stated or shown | Evidence-led opening |
-| Approved body/script and promised payoff | Keeps the hook honest | Rewriting an existing video |
-| Platform and format | Adapts the presentation | Platform-specific brief |
-| Tone, language and phrases to avoid | Preserves the voice | Brand/personality request |
-| People, props, footage, budget/time | Makes first-frame ideas feasible | Video production |
-| References with links/transcripts/screenshots | Separates inspected source from assumption | Reference adaptation |
-| Reference metrics, dates and organic/paid status | Describes what performance is actually known | A proven-reference request |
-| Previously used/rejected premises and results | Avoids repetitive concepts | Repeated use/iteration |
-| Number of concepts versus wording variants | Avoids a synonym list | Multiple options |
+| Product/action and material | Makes the sound connected and credible | Cue selection |
+| Script/storyboard and intended meaning | Gives each cue a job | A coherent brief |
+| Actual timed footage or only planned beats | Determines whether timestamps can be real | Sync instructions |
+| Narration/dialogue and available audio | Avoids competing with speech | Mix/handoff planning |
+| Real product sound versus editorial effect | Prevents misleading product claims | Substituted sound |
+| Recording access, safe environment and equipment | Gives a feasible source route | DIY recording plan |
+| Platform, duration and presentation context | Sets the production context | Platform-specific version |
+| Source file/link and exact rights/use terms | Avoids assuming clearance | Asset use/handoff |
+| Intended foreground/background/under-speech role | Creates hierarchy | Editor brief |
+| Event anchor, sync strictness, tail/ending | Makes timing executable | Editing |
+| Delivery specification, if provided | Avoids invented universal mastering targets | Actual final mix delivery |
+| Known sample rate/channels/duration/stems | Coordinates real assets | When files actually exist |
+| Essential non-speech meaning and captions | Preserves understanding without sound | Final video/accessibility review |
+| Tone and sounds to avoid | Keeps the palette appropriate | Brand-specific direction |
 
-## Optional creative brief
-Problem or tension:
-Product's supported role:
-Evidence we can show:
-Actual next beat/payoff:
-Intended next action:
-What we can film/create:
-References and known metrics:
-What to avoid repeating:
+## Optional editor brief
+Scene/event:
+Cue job:
+Action/material:
+Perspective/environment:
+Actual or illustrative:
+Event/time anchor:
+Speech to protect:
+Source and rights status:
+Ending/transition:
+Mute treatment:
 
-No customer identities or private account access is needed to write hooks.
+A text-only brief does not require uploading private conversations, using a microphone or generating audio.

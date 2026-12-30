@@ -1,14 +1,15 @@
-# Evidence foundations: Hook Lab
+# Evidence foundations: Sound Cue
 
 Sources checked: 2026-12-24.
 
 | Source | Evidence type | Supported point | How the skill uses it |
 |---|---|---|---|
-| [TikTok: creative best practices](https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en) | Platform recommendations, updated June 2025; not a universal law | Early proposition, a hook/body/CTA structure and platform-appropriate presentation are recommended starting points | Check the opening, product bridge, actual payoff and intended next action; adapt to the requested platform |
-| [Google: ABCD creative playbook](https://www.thinkwithgoogle.com/_qs/documents/15987/ABCDs_PDFPlaybook_April2022_Final.pdf) | Platform-published research-informed YouTube guidance, 2022 | Attention, branding, connection and direction have distinct roles | Assess whether an attention device also connects to the product/message and the desired action |
+| [Berklee: Foley artist](https://www.berklee.edu/career-pathways/foley-artist) | Specialist educational guidance | Foley supports actions on screen with deliberately created/recorded effects | Specify the visible event and intended sync, not a generic effect list |
+| [W3C WAI: captions](https://www.w3.org/WAI/media/av/captions/) | Accessibility guidance | Captions convey speech and meaningful non-speech information | Preserve essential meaning on mute and identify meaningful nonverbal sound captions |
+| [TikTok: creative best practices](https://ads.tiktok.com/resources/help/article/creative-best-practices?lang=en) | Platform recommendation | Audio is part of TikTok-native creative | Plan purposeful nonmusical effects/speech support without assuming every platform or concept needs the same treatment |
 
 ## Operational rules from this review
-Timing recommendations in a platform guide are starting points for that environment, not a guaranteed recipe. The prompt should know whether it is writing a paid ad, an educational post or another format before choosing a CTA or branding emphasis. No numerical lift from a source is a forecast for a user's new concept.
+Do not equate a script review with listening or loudness measurement. The cue sheet's perspective, priority and source details are production planning choices. The plan does not certify accessibility compliance, licensing or mix quality. Nonmusical sound planning is this skill's scope; no music generation, fetching or provider access is part of using it.
 
-## Our own creative procedure
-The premise shortlist, product-connected weirdness check, qualitative repair labels and concept ledger are our workflow choices. They support coherent execution but are not scientifically validated scores. A product-connected surprise can be proposed when useful; neither guide establishes that every ad needs a strange opening. Generated variants remain untested until actual evaluation.
+## Our own output design
+The lean/optional cue plan, rights-status column and editor QA checklist are workflow choices. They help make a brief actionable. They do not establish performance lift or a universal loudness target, and the absence of a useful sound opportunity can legitimately lead to a silent or voice-led recommendation.

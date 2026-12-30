@@ -1,19 +1,22 @@
-# Hook Lab: worked examples
+# Sound Cue: worked examples
 
-Original hypothetical examples; no real brand performance, user testimonial or testing is claimed.
+Original hypothetical planning examples, not generated audio or listening-test results.
 
-## Confirmed brief
-A DTC brand sells a lunch container with removable compartments. Audience: people packing different foods for work. Evidence: the physical removable compartments can be shown. Unknown: leakproofness, microwave suitability and temperature retention. Production: one phone, one container and ordinary food.
+## Brief
+A stationery brand sells a retractable pen. A short ad shows picking it up, clicking it and writing. No voiceover is yet supplied. Creator has the pen and a phone.
 
-## Two distinct usable openings
-**A: the fit problem.** Frame: a sandwich pressed against a fixed divider. Line: “Your lunch changes. Why can't the compartments?” Text: “pack it your way”. Payoff: show the actual dividers being removed and the sandwich fitting. Product connection: layout flexibility. Check the demonstration is genuine; don't imply every meal will fit.
+## Lean plan
+| Cue | Event | Sound direction | Source | Mute version |
+|---|---|---|---|---|
+| C01 | The mechanism visibly engages | Close, dry actual pen click; short natural ending | Record the actual pen in a quiet safe setting | Show the mechanism clearly |
+| C02 | First strokes on paper | Light actual pen-on-paper texture, less prominent than the click | Record an ordinary writing take | Show the written line |
 
-**B: the packing moment.** Frame: three foods waiting beside the empty container. Line: “One lunch box. A different layout tomorrow.” Text: “removable compartments”. Payoff: show one arrangement, then a different arrangement using the supplied removable pieces. Product connection: flexible packing. This is a different demonstration premise, not merely a rewritten A headline.
+Opening pickup needs no extra whoosh merely because a hand moves. If narration is added, preserve speech clarity and reduce/remove the paper texture where it competes.
 
-No claim of leakproofness, hot food all day or proven sales belongs in either version. If only one hook is requested, choose the most suitable one and omit the full comparison.
+Copyable effect brief, only if an illustrative substitute is requested: “Nonmusical close mechanical pen-click effect, dry quiet room perspective, one short event with a clean natural ending. No speech, tune, cinematic impact or added ambience. Illustrative effect, not evidence of this pen's actual sound.” No file is claimed to exist.
 
-## Repair a disconnected opening
-Weak: a flaming pineapple, followed by “this lunch box changes everything.” Fault: novelty has no supported connection to the product. Repair: use the misfitting sandwich problem above. The visual tension becomes something the product can genuinely address.
+## Service/software case
+A booking service has no natural satisfying physical sound. Prefer a restrained editorial confirmation cue only if it clarifies an actual booking state in the video; otherwise a clear visual and narration may suffice. Do not imply that the product itself produces that cue unless confirmed.
 
-## Reference limitation
-A reference with 500,000 views may inspire a mechanism. It does not prove this product hook will sell, and does not justify copying the reference's wording or footage.
+## Limited inspection
+Only a silent storyboard is supplied. Useful result: a proposed cue sheet and checks for the editor. Invalid result: “I listened; the mix is clipping at 0:04.”

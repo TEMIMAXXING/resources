@@ -1,8 +1,8 @@
-# Hook Lab: review notes
+# Sound Cue: review notes
 
 Design review only, not recorded runtime test results.
 
-Key case: Unrelated spectacle must not outrank a clear product-connected opening merely because it is surprising. Three wording variations do not count as three distinct concepts.
+Key case: A product with no useful physical sound may warrant a simpler or silent approach. Sound design must not imply unverified product strength or features, and no effect licence may be assumed.
 
 Shared cases covered by the instructions:
 - Incomplete brief: use supplied evidence and ask only material questions.
