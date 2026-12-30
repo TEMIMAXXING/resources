@@ -14,6 +14,9 @@ Built to help you turn useful ideas into everyday work across paid media, creati
 | Scale Signal | Review the evidence, economics and constraints behind a budget increase | [Open Scale Signal](skills/scale-signal/) |
 | Hook Lab | Build product-connected openings with a clear first frame and payoff | [Open Hook Lab](skills/hook-lab/) |
 | Sound Cue | Plan purposeful nonmusical sound and an actionable editor brief | [Open Sound Cue](skills/sound-cue/) |
+| Cast Check | Choose who should appear in your ad and get a filming brief based on buyer questions | [Open Cast Check](skills/cast-check/) |
+| Static Check | Review an image ad before launch or investigate clicks and sales afterwards | [Open Static Check](skills/static-check/) |
+| Winner Pattern | Compare winning and weaker ads and choose one pattern to test | [Open Winner Pattern](skills/winner-pattern/) |
 
 ## How to use a skill
 
