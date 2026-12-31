@@ -16,3 +16,9 @@ Future check: use the same input with a normal prompt and this skill in separate
 ## Additional review completed
 
 Compared the initial workflow with public neighbouring skills; added a dedicated diagnosis guide and original worked examples. Review status remains a design/instruction review, not an executed ChatGPT/Claude comparison.
+
+## Merge with supplied Claude material
+
+Combined action-specific queries, phone recording and concise editor handoffs with the original product/speech/mute safeguards. Removed universal sound-first timing, fixed cue counts, automatic gain/brightness boosts and unverified exact trim offsets. One canonical SKILL.md serves both ChatGPT and Claude.
+
+This remains a design review, not a fresh cross-platform runtime comparison. Package checks do not prove better model outputs. Source pages were reviewed as metadata; no audio was downloaded or auditioned.

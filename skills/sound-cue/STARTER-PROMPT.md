@@ -1,18 +1,15 @@
-# Sound Cue: starter prompts
+# Starter prompts
 
-Attach SKILL.md or paste its full contents, then use a request below. A GitHub link alone may not be readable by your assistant.
+Attach SKILL.md in ChatGPT or Claude and use a request below.
 
-## Simple start
-Use Sound Cue. Help me plan sound for this product ad and give me something I can hand to an editor. Include how it will still make sense on mute.
+## Simple
+Use Sound Cue. I sell [product]. Here is my script or idea: [paste]. Help me find suitable product sounds and give my editor a practical brief. Ask only questions that materially change the advice.
 
-[Paste or attach what you have.]
+## Source finding
+Use Sound Cue and SOURCING-GUIDE.md. The actions are [actions/materials]. This is for [paid ads/organic]. I [can/cannot] record it myself. Find a small shortlist of free effects with actual asset links when checked. Separate page checks, listening and licence checks. Explain any outstanding editor-handoff requirements.
 
-## Quick answer without questions
-Use Sound Cue. Do not ask questions. Give me the most useful answer supported by what I provide. Keep assumptions separate, explain important limits and do not invent facts. Keep it short.
+## Quick, incomplete request
+Use Sound Cue. I sell [product]. No questions for now. Give me useful sound moments, exact search phrases and a short editor brief. Label assumptions and anything unverified.
 
-[Paste your information.]
-
-## Full review
-Use Sound Cue with the information below. Give me the structured review described in the skill, prioritise what matters, and identify any missing evidence that would change the recommendation.
-
-[Paste the optional input template or your own brief.]
+## Existing video
+Use Sound Cue to review this cut, focusing on [problem]. Explain what you actually inspected, what to change and what the editor needs to check. Do not invent measured loudness or trim points.

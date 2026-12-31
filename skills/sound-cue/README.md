@@ -1,28 +1,24 @@
 # Sound Cue
 
-A reusable marketing skill by **TEMIMAXXING**.
+One shared skill for ChatGPT and Claude. No separate provider editions to maintain.
 
-Plan product-connected nonmusical sound moments and practical editor briefs for ads, with recording or licensed-source options and a version that remains understandable on mute.
+## Use it
 
-## Use in ChatGPT or Claude
-1. Open [SKILL.md](SKILL.md), download/attach it or paste the complete contents in a new conversation.
-2. Say: **Use these Sound Cue instructions for my request.**
-3. Supply what you have. Start with [a ready-made prompt](STARTER-PROMPT.md) or use the [optional brief](INPUT-TEMPLATE.md).
+Attach SKILL.md to a normal conversation, or paste its contents, and ask the assistant to use it. Add SOURCING-GUIDE.md for source-finding. Projects can use these same files as supported by their interface.
 
-It accepts incomplete requests, asks focused questions when needed and follows requests for shorter outputs. No particular paid connector or native skill installation is needed for text-based use. Upload and browsing support vary by interface; pasting is the fallback. A GitHub URL is not proof the assistant has read the file.
+Where native skill import is supported, import the sound-cue folder or ZIP through that product's supported process. ZIP installation is not available in every interface. Compatible coding agents can install the same folder using their skill installation workflow.
 
-For skill-capable agents, ask your agent to install this folder through its supported installation method and confirm where it installed it. Attaching instructions in a conversation is different from native installation.
+A GitHub link alone does not guarantee the model can read the files. Fresh asset checks need browsing; listening needs suitable audio tools. Without them the skill provides honest queries, recording plans and editor briefs.
 
-## Review status
-Instructions and package structure reviewed; fresh ChatGPT/Claude runtime comparisons have not been performed for this package. Better performance than an ordinary prompt has not been established. Review factual claims before publishing or acting on advice.
+## Files
 
-## Detailed help and examples
+- [Shared skill](SKILL.md)
+- [Starter prompts](STARTER-PROMPT.md)
+- [Optional input template](INPUT-TEMPLATE.md)
+- [Sourcing guide](SOURCING-GUIDE.md)
+- [Diagnosis guide](DIAGNOSIS-GUIDE.md)
+- [Worked examples](WORKED-EXAMPLES.md)
+- [Evidence](EVIDENCE.md)
+- [Review notes](REVIEW-NOTES.md)
 
-- [Diagnosis guide](DIAGNOSIS-GUIDE.md): targeted failure cases and repairs.
-- [Worked examples](WORKED-EXAMPLES.md): original hypothetical examples, not claimed test outputs.
-
-For deeper reviews, attach these alongside SKILL.md or paste their relevant sections. The core works without them.
-
-## Sources and input coverage
-
-Read [Evidence foundations](EVIDENCE.md) for primary-source guidance, its scope, and the rules incorporated into the skill. [The input template](INPUT-TEMPLATE.md) now explains why each field matters and when to supply it. Start with the minimum; deeper fields are optional until the decision needs them.
+No third-party audio is bundled. Shared instructions do not mean identical outputs or proven superiority to a normal prompt.

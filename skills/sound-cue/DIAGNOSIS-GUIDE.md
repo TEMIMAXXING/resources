@@ -20,3 +20,15 @@ Use supplied frame/time anchors only. Leave unknown asset metadata blank with a 
 
 ## When Sound Cue is a poor fit
 A concept with no useful audible product moment, no accessible visual action and no benefit from editorial sound may be better voice-led or silent. The skill should be able to recommend that. A recording or mixing tool can execute a brief; this skill does not pretend to be an audio renderer or mastering engine.
+
+## Source and execution problems
+
+| Problem | Response |
+|---|---|
+| Broad search results | Add material, mechanism and perspective; relax one constraint at a time. |
+| Wrong product action | Reject even a satisfying sound if it misrepresents the product. |
+| Page opens, audio not inspected | Report metadata and mark audition pending. |
+| Blocked link or no browsing | Offer exact manual queries or recording alternatives; do not invent verification. |
+| Free asset, unclear commercial permission | Keep clearance pending and seek a documented alternative. |
+| Raw sharing restricted | Have the editor obtain their own permitted copy. |
+| Untimed footage | Use action anchors, with any estimated timing labelled proposed. |

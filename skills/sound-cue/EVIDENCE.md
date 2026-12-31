@@ -13,3 +13,7 @@ Do not equate a script review with listening or loudness measurement. The cue sh
 
 ## Our own output design
 The lean/optional cue plan, rights-status column and editor QA checklist are workflow choices. They help make a brief actionable. They do not establish performance lift or a universal loudness target, and the absence of a useful sound opportunity can legitimately lead to a silent or voice-led recommendation.
+
+## Source-finding review: 31 December 2026
+
+See [SOURCING-GUIDE.md](SOURCING-GUIDE.md) for official library terms, checked asset-page examples and review limits. Audio was not downloaded or auditioned. Search queries and editor-brief structure are workflow choices, not experimentally established performance claims.

@@ -20,3 +20,13 @@ A booking service has no natural satisfying physical sound. Prefer a restrained 
 
 ## Limited inspection
 Only a silent storyboard is supplied. Useful result: a proposed cue sheet and checks for the editor. Invalid result: “I listened; the mix is clipping at 0:04.”
+
+## Incomplete sourcing example: still bottled cold brew
+
+Authored example, not a recorded model test. User asks for sound help with no questions. Assume a glass bottle with screw cap poured over ice, and label that assumption.
+
+- Cap: record the real opening, or search `glass bottle screw cap opening close up sound effect`.
+- Ice: search `ice cubes drop empty glass close up sound effect`; the sourcing guide has a checked page lead with audition pending.
+- Pour: search `liquid pour glass close up sound effect`; avoid fizz implying carbonation.
+
+Editor brief: match selected effects to visible contact, audition against narration, retain only useful tails and keep the product clear on mute. No precise trim offsets are available from this untimed request. Next action: record the actual cap and audition the linked library candidates. Without browsing in this run, the example links are not freshly verified.

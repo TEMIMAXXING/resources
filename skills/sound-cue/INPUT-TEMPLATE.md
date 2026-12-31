@@ -40,3 +40,12 @@ Ending/transition:
 Mute treatment:
 
 A text-only brief does not require uploading private conversations, using a microphone or generating audio.
+
+## Source-finding details (optional)
+Wanted help: ideas / source links / recording / editor brief / existing-cut review:
+Paid ads, organic or both:
+Free-only or other budget:
+Can you record the actual product?
+Can this assistant browse and inspect audio?
+Who will obtain the source files: you or your editor?
+Any known attribution or source-transfer restrictions?
